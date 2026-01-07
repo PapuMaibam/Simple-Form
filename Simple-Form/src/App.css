@@ -1,0 +1,70 @@
+/* Container styling */
+.form-container {
+  font-family: Arial, sans-serif;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #020617;
+  color: #e5e7eb;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+}
+
+/* Input fields */
+.form-container input {
+  width: 90%;
+  padding: 8px 12px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #38bdf8;
+  background-color: #0a0f23;
+  color: #e5e7eb;
+}
+
+.form-container input:focus {
+  outline: none;
+  border-color: #22c55e;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.5);
+}
+
+/* Buttons */
+.like-btn {
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: 1px solid #38bdf8;
+  background-color: #020617;
+  color: #e5e7eb;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-right: 10px;
+}
+
+.like-btn:hover {
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+  transform: translateY(-1px);
+}
+
+.like-btn.active {
+  border-color: #22c55e;
+  color: #bbf7d0;
+}
+
+/* Submitted data */
+.submitted-data {
+  margin-top: 20px;
+  background-color: #0a0f23;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #38bdf8;
+}
+
+.submitted-data h3 {
+  margin-bottom: 8px;
+  color: #38bdf8;
+}
+
+.submitted-data p {
+  margin: 4px 0;
+  color: #a5f3fc;
+}
